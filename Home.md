@@ -1,0 +1,15 @@
+Welcome to the cb-git101-tutorial wiki!
+
+Here are some important links we've discussed in this tutorial:
+
+[What is Version Control?](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control) 
+
+[Why Git?](https://www.atlassian.com/git/tutorials/why-git)
+
+[Git Workflow for Agile Teams](https://www.atlassian.com/agile/software-development/git)
+
+[Git Best Practices](https://sethrobertson.github.io/GitBestPractices/)
+
+[Pro Git Free Ebook](https://github.com/progit/progit2/releases/download/2.1.413/progit.pdf)
+
+[How to Create an Awesome Github Profile](https://www.masaischool.com/blog/making-an-outstanding-github-profile/)
