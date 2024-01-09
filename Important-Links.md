@@ -12,7 +12,7 @@ Here are some important links we've discussed in this tutorial:
 
 [Why Git?](https://www.atlassian.com/git/tutorials/why-git)
 
-[What is SHA-1](https://git-scm.com/docs/hash-function-transition/)
+[What is SHA-1](https://ericsink.com/vcbe/html/cryptographic_hashes.html)
 
 [Git Workflow for Agile Teams](https://www.atlassian.com/agile/software-development/git)
 
