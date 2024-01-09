@@ -1,6 +1,6 @@
 Welcome to the cb-git101-tutorial wiki!
 
-Here are some important links we've discussed in this tutorial:
+Here are some important links we've discussed in this tutorial plus some others for further reference/reading:
 
 [Install Git](http://git-scm.com/download/win)
 
