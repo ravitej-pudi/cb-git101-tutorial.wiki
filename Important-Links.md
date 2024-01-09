@@ -12,6 +12,8 @@ Here are some important links we've discussed in this tutorial:
 
 [Why Git?](https://www.atlassian.com/git/tutorials/why-git)
 
+[What is SHA-1](https://git-scm.com/docs/hash-function-transition/)
+
 [Git Workflow for Agile Teams](https://www.atlassian.com/agile/software-development/git)
 
 [Git Best Practices](https://sethrobertson.github.io/GitBestPractices/)
