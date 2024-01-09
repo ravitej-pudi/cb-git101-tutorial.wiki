@@ -2,6 +2,12 @@ Welcome to the cb-git101-tutorial wiki!
 
 Here are some important links we've discussed in this tutorial:
 
+[Install Git](http://git-scm.com/download/win)
+
+[Install Visual Studio Code](https://code.visualstudio.com/Download)
+
+[Install Github Desktop](https://central.github.com/deployments/desktop/desktop/latest/win32)
+
 [What is Version Control?](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control) 
 
 [Why Git?](https://www.atlassian.com/git/tutorials/why-git)
