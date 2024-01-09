@@ -14,7 +14,7 @@
 
 `git push origin main` To push your changes to the Github Repo. 
 
-'git diff' Runs a diff(difference) function on Git Data Sources. These data sources can be commits, branches, and more. 
+`git diff` Runs a diff(difference) function on Git Data Sources. These data sources can be commits, branches, and more. 
 
 `git restore` To undo the staged changes
 
