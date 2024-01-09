@@ -22,4 +22,6 @@ Here are some important links we've discussed in this tutorial:
 
 [Pro Git Free Ebook](https://github.com/progit/progit2/releases/download/2.1.413/progit.pdf)
 
+[Git MS Learn Module](https://learn.microsoft.com/en-us/training/paths/intro-to-vc-git/)
+
 [How to Create an Awesome Github Profile](https://www.masaischool.com/blog/making-an-outstanding-github-profile/)
