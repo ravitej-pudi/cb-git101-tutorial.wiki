@@ -16,6 +16,8 @@ Here are some important links we've discussed in this tutorial:
 
 [Git Workflow for Agile Teams](https://www.atlassian.com/agile/software-development/git)
 
+[Difference between Git Clone & Fork](https://github.com/orgs/community/discussions/35849)
+
 [Git Best Practices](https://sethrobertson.github.io/GitBestPractices/)
 
 [Pro Git Free Ebook](https://github.com/progit/progit2/releases/download/2.1.413/progit.pdf)
