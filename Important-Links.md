@@ -20,6 +20,8 @@ Here are some important links we've discussed in this tutorial plus some others 
 
 [Git Best Practices](https://sethrobertson.github.io/GitBestPractices/)
 
+[Git Visual Guide](https://www.freecodecamp.org/news/gitting-things-done-book/)
+
 [Pro Git Free Ebook](https://github.com/progit/progit2/releases/download/2.1.413/progit.pdf)
 
 [Git MS Learn Module](https://learn.microsoft.com/en-us/training/paths/intro-to-vc-git/)
